@@ -1,0 +1,21 @@
+{
+  "scopeName": "source.dart",
+  "patterns": [
+    {
+      "match": "//.*$",
+      "name": "comment.line.double-slash.dart"
+    },
+    {
+      "match": "'(?:[^'\\\\]|\\\\.)*'",
+      "name": "string.quoted.single.dart"
+    },
+    {
+      "match": "\"(?:[^\"\\\\]|\\\\.)*\"",
+      "name": "string.quoted.double.dart"
+    },
+    {
+      "match": "\\b(void|int|double|String|class|return|if|else|for|while|import|new|const|final)\\b",
+      "name": "keyword.control.dart"
+    }
+  ]
+}

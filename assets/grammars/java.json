@@ -1,0 +1,17 @@
+{
+  "scopeName": "source.java",
+  "patterns": [
+    {
+      "match": "//.*$",
+      "name": "comment.line.double-slash.java"
+    },
+    {
+      "match": "/\\*.*?\\*/",
+      "name": "comment.block.java"
+    },
+    {
+      "match": "\\b(public|private|class|return|if|else|import|package|new|void|int|String|boolean)\\b",
+      "name": "keyword.control.java"
+    }
+  ]
+}

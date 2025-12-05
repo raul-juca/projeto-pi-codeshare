@@ -1,0 +1,21 @@
+{
+  "scopeName": "source.python",
+  "patterns": [
+    {
+      "match": "#.*$",
+      "name": "comment.line.number-sign.python"
+    },
+    {
+      "match": "'(?:[^'\\\\]|\\\\.)*'",
+      "name": "string.quoted.single.python"
+    },
+    {
+      "match": "\"(?:[^\"\\\\]|\\\\.)*\"",
+      "name": "string.quoted.double.python"
+    },
+    {
+      "match": "\\b(def|class|return|if|else|import|from|for|while|in|print|True|False|None)\\b",
+      "name": "keyword.control.python"
+    }
+  ]
+}

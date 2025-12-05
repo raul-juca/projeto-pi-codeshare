@@ -1,0 +1,13 @@
+{
+  "scopeName": "source.json",
+  "patterns": [
+    {
+      "match": "\\b(true|false|null)\\b",
+      "name": "constant.language.json"
+    },
+    {
+      "match": "\"(?:[^\"\\\\]|\\\\.)*\"(?=\\s*:)",
+      "name": "support.type.property-name.json"
+    }
+  ]
+}

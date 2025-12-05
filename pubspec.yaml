@@ -1,0 +1,53 @@
+name: piprojeto
+description: "A new Flutter project."
+publish_to: 'none' # Não publica no pub.dev
+
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  curved_navigation_bar: ^1.0.3
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.7.7
+  image_picker: ^1.1.2
+  badges: ^3.1.2 #
+  intl: ^0.20.2
+  
+  # ❗️❗️ AQUI ESTÁ A MUDANÇA ❗️❗️
+  # REMOVIDO: o 'syntax_highlight'
+  # ADICIONADO:
+  flutter_highlight: ^0.7.0 # Pacote novo que funciona na web
+  video_player: ^2.10.1
+  chewie: ^1.13.0
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  # ❗️❗️ MUDANÇA ❗️❗️
+  # As pastas de assets do pacote antigo foram removidas.
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21 # Importante para funcionar em Androids novos
